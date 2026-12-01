@@ -247,7 +247,10 @@ export const baseConfig = defineConfig({
     '@stylistic/no-confusing-arrow': 2,
     '@stylistic/no-floating-decimal': 2,
     '@stylistic/quote-props': ['error', 'as-needed'],
-    '@stylistic/array-bracket-spacing': 2,
+    // These rules are marked as depricated. Use the '@stylistic/list-style' rule instead.
+    // '@stylistic/array-bracket-spacing': 2,
+    // '@stylistic/object-curly-newline': ['error', { 'consistent': true }],
+    // '@stylistic/object-curly-spacing': ['error', 'always'],
     '@stylistic/arrow-parens': ['error', 'as-needed'],
     '@stylistic/arrow-spacing': 2,
     '@stylistic/block-spacing': 2,
@@ -268,6 +271,9 @@ export const baseConfig = defineConfig({
       'always',
       { 'exceptAfterSingleLine': true },
     ],
+    '@stylistic/list-style': ['error', {
+      empty: 'never'
+    }],
     '@stylistic/max-len': ['error', { code: 100 }],
     '@stylistic/max-statements-per-line': ['error', { max: 1 }],
     '@stylistic/multiline-ternary': ['error', 'always-multiline'],
@@ -279,8 +285,6 @@ export const baseConfig = defineConfig({
     '@stylistic/no-trailing-spaces': 2,
     '@stylistic/no-whitespace-before-property': 2,
     '@stylistic/nonblock-statement-body-position': ['error', 'beside'],
-    '@stylistic/object-curly-newline': ['error', { 'consistent': true }],
-    '@stylistic/object-curly-spacing': ['error', 'always'],
     '@stylistic/operator-linebreak': ['error', 'after', {
       overrides: {
         '?': 'before',
