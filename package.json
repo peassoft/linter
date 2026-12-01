@@ -1,6 +1,6 @@
 {
   "name": "@peassoft/linter",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "description": "Oxlint config for PeasSoft projects",
   "type": "module",
   "exports": "./dist/index.js",
@@ -26,8 +26,8 @@
     "build": "del-cli dist && tsc -p tsconfig-build.json"
   },
   "dependencies": {
-    "@stylistic/eslint-plugin": "~5.10",
-    "oxlint": "~1.90",
+    "@stylistic/eslint-plugin": "~6.0",
+    "oxlint": "~1.96",
     "oxlint-tsgolint": "^7.0.2002"
   },
   "devDependencies": {

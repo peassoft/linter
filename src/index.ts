@@ -132,6 +132,8 @@ export const baseConfig = defineConfig({
     'typescript/related-getter-setter-pairs': 'error',
     'typescript/require-await': 'error',
     'typescript/restrict-plus-operands': 'error',
+    // Added in v1.95.0
+    'typescript/no-unsafe-class-instance-assignment': 'error',
 
     // unicorn
     // Only default rules
@@ -308,5 +310,8 @@ export const baseConfig = defineConfig({
     '@stylistic/wrap-iife': 2,
     '@stylistic/wrap-regex': 2,
     '@stylistic/yield-star-spacing': 2,
+    // Added in v6
+    '@stylistic/jsx-shorthand-fragment': 2,
+    '@stylistic/jsx-shorthand-boolean': 2,
   },
 });

@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.0.0] - 2026-12-01
+
+## Added
+
+- [BREAKING] Add new rule: `@stylistic/jsx-shorthand-fragment`.
+- [BREAKING] Add new rule: `@stylistic/jsx-shorthand-boolean`.
+- [BREAKING] Add new rule: `typescript/no-unsafe-class-instance-assignment`.
+
+## Changed
+
+- Upgrade `oxlint` to v1.96.
+- Upgrade `@stylistic/eslint-plugin` to v6.0.
+
 ## [4.0.0] - 2026-10-31
 
 ### Added
