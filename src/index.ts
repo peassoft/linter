@@ -132,8 +132,9 @@ export const baseConfig = defineConfig({
     'typescript/related-getter-setter-pairs': 'error',
     'typescript/require-await': 'error',
     'typescript/restrict-plus-operands': 'error',
-    // Added in v1.95.0
-    'typescript/no-unsafe-class-instance-assignment': 'error',
+    // The rule is desabled as it breaks huge amount of test files where custom objects are
+    // coersed to types like Request, etc.
+    // 'typescript/no-unsafe-class-instance-assignment': 'error',
 
     // unicorn
     // Only default rules

@@ -1,6 +1,6 @@
 {
   "name": "@peassoft/linter",
-  "version": "5.0.1",
+  "version": "5.0.2",
   "description": "Oxlint config for PeasSoft projects",
   "type": "module",
   "exports": "./dist/index.js",
